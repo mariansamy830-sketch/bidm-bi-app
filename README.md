@@ -6,6 +6,10 @@ Interactive BI dashboard (Streamlit + Plotly) built for BIDM Assignment 3.
 
 ![Dashboard screenshot](screenshot.png)
 
+![Comparison tab](screenshot-comparison.png)
+
+![Drill-down tab](screenshot-drilldown.png)
+
 ## Dataset
 Real dataset: **Superstore Sales** (Kaggle — [Sales Forecasting by rohitsahoo](https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting)).
 9,800 order lines, Jan 2015 – Dec 2018, US regions, 3 categories / 17 sub-categories, 3 customer segments, 4 ship modes.
